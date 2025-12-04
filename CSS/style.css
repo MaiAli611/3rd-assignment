@@ -1,0 +1,342 @@
+/* ? Global CSS */
+body {
+  margin: 0;
+  font-family: "Alegreya", serif;
+}
+.container {
+  width: 80%;
+  margin: auto;
+}
+.clear-fix {
+  clear: both;
+}
+h1 {
+  text-align: center;
+  color: white;
+  font-size: 76px;
+  font-weight: 400;
+}
+ul {
+  list-style-type: none;
+}
+
+/* ?First_section */
+.navlinks li {
+  display: inline-block;
+  margin-left: 20px;
+  padding-top: 15px;
+}
+.img_nav {
+  float: left;
+}
+.navlinks {
+  float: right;
+}
+a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 400;
+}
+.img_nav img {
+  width: 200px;
+  padding-top: 15px;
+}
+.bg_image {
+  height: 100vh;
+  background-image: url(../images/drew-coffman-1872.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.welcome {
+  padding-top: 130px;
+  text-align: center;
+  color: white;
+  font-size: 22px;
+  font-weight: 400;
+}
+.describtion {
+  text-align: center;
+  color: white;
+  font-size: 24px;
+  font-weight: 400;
+}
+.more_info {
+  text-align: center;
+}
+.learn_more {
+  border-radius: 5px;
+  border-style: hidden;
+  padding: 15px 20px;
+  background-color: #8e7754;
+  display: inline-block;
+  margin-right: 10px;
+}
+.contact_us {
+  border-radius: 5px;
+  border-style: solid;
+  padding: 15px 20px;
+  display: inline-block;
+}
+
+/*? second_section */
+.who_are_we {
+  padding-block: 100px;
+}
+.main_paragraph h2 {
+  font-weight: 400;
+  font-size: xx-large;
+}
+.baguette_image {
+  width: 560px;
+  height: 500px;
+  display: inline-block;
+  vertical-align: top;
+}
+.baguette_image img {
+  width: 100%;
+  height: 100%;
+}
+.main_paragraph {
+  display: inline-block;
+  vertical-align: top;
+  width: 560px;
+  margin-left: 80px;
+}
+.main_paragraph h2 {
+  color: #303030;
+}
+.main_paragraph p {
+  color: #686868;
+}
+.icons li div {
+  display: inline-block;
+  vertical-align: middle;
+  width: 45px;
+}
+.icons li img {
+  width: 100%;
+  display: inline-block;
+  vertical-align: middle;
+  border: 1px;
+  border-style: solid;
+  border-color: #dedede;
+  border-radius: 100%;
+}
+.icons div p {
+  width: 250px;
+  color: #686868;
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 15px;
+}
+.our_location_paragraph h2 {
+  font-weight: 400;
+  font-size: 32px;
+  font-size: xx-large;
+  margin-top: 130px;
+}
+
+/*? Third_section */
+.our_location {
+  background-color: #f8f8f8;
+}
+.bakery_shop {
+  width: 560px;
+  height: 500px;
+  display: inline-block;
+}
+.our_location_paragraph {
+  vertical-align: top;
+  display: inline-block;
+  width: 590px;
+}
+.our_location_paragraph .text_content {
+  color: #686868;
+  font-weight: 400;
+  font-size: 17px;
+  vertical-align: top;
+}
+.bakery_shop img {
+  width: 100%;
+  height: 100%;
+  margin-left: 50px;
+  vertical-align: top;
+}
+
+/* ? fourth_section */
+.our_baking {
+  padding-block: 140px;
+}
+.header h2 {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 400;
+}
+.header p {
+  text-align: center;
+  font-size: 17px;
+  font-weight: 400;
+  color: #888888;
+}
+.item {
+  float: left;
+  width: 30.3333%;
+  margin: 15px;
+}
+.item img {
+  width: 100%;
+}
+.item h3 {
+  text-align: center;
+  color: #303030;
+  font-size: 22px;
+  font-weight: 400;
+}
+.item p {
+  text-align: center;
+  color: #686868;
+  font-size: 17px;
+  font-weight: 400;
+}
+
+/* ? fifth_section */
+.contact_section {
+  padding-block: 90px;
+  background-color: #f8f8f8;
+}
+.title_1 h3 {
+  color: #303030;
+  font-size: 32px;
+  font-weight: 400;
+}
+.title_1 p {
+  color: #686868;
+  font-size: 17px;
+  font-weight: 400;
+}
+.contact_detailes p {
+  width: 560px;
+  color: #686868;
+  font-size: 17px;
+  font-weight: 400;
+}
+.contact_detailes {
+  width: 70px;
+}
+.contact_detailes li img {
+  width: 100%;
+  float: left;
+  border-radius: 40px;
+  background-color: #8e7754;
+  margin-right: 50px;
+}
+.maps {
+  float: right;
+  width: 50%;
+  margin: auto;
+}
+.contact_info {
+  float: left;
+  width: 50%;
+}
+
+/* ? final_section */
+.final {
+  padding-block: 70px;
+  background-color: #403d38;
+}
+.detailes {
+  /* text-align: left; */
+  color: #969696;
+  font-size: 14px;
+  font-weight: 400;
+  /* width: 1300px; */
+}
+.more_detailes p {
+  font-size: 17px;
+  font-weight: 400;
+}
+.more_detailes {
+  width: 25%;
+  float: left;
+}
+.more_detailes span {
+  color: white;
+  font-size: 18px;
+  font-weight: 400;
+}
+.more_detailes .arrows li {
+  list-style-type: ">";
+  margin-bottom: 10px;
+  margin-right: 5px;
+  border: 2px;
+  border-top-color: transparent;
+  border-left-color: transparent;
+  border-right-color: transparent;
+  border-style: solid;
+  border-bottom-color: #45423d;
+  padding-bottom: 7px;
+}
+.contact_1 {
+  width: 400px;
+  height: 250px;
+  background-image: url(../images/contact-details-map.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.contact_1 li{
+  width: 30px;
+}
+.contact_1 li img {
+  width: 100%;
+  float: left;
+  margin-right: 10px;
+}
+.contact_1 li p,
+.contact_1 li a {
+  float: left;
+  width: 400px;
+  border: 2px;
+  border-bottom-color: #45423d;
+  border-top-color: transparent;
+  border-left-color: transparent;
+  border-right-color: transparent;
+  border-style: solid;
+  padding-bottom: 7px;
+}
+.contact_1 a {
+  color: #969696;
+}
+/* ? copy_right_section*/
+.copy_right {
+  background-color: #353330;
+  padding-block: 40px;
+}
+.footer {
+  margin: auto;
+  width: 400px;
+}
+.copy_right img {
+  width: 100%;
+}
+.copy_right p {
+  color: #777777;
+  text-align: center;
+}
+.the_final_img {
+  width: 250px;
+  margin: auto;
+}
+.logo {
+  width: 45px;
+  float: left;
+  margin-left: 10px;
+}
+.logo img {
+  width: 100%;
+  border-radius: 100px;
+  background-color: #45423d;
+}
